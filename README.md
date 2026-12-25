@@ -47,9 +47,28 @@ imagens do conjunto CIFAR-100, explorando técnicas como:
 
 ### Redes Generativas Adversariais (GAN)
 
-Estudo da arquitetura de redes generativas adversariais
-utilizando o conjunto de dados MNIST, explorando a construção
-de redes geradoras e discriminadoras.
+Implementação de uma rede generativa adversarial para geração
+de imagens de dígitos manuscritos utilizando o conjunto de dados
+MNIST.
+
+A arquitetura é composta por duas redes neurais:
+
+- **Gerador:** responsável pela geração de imagens a partir de
+  vetores de ruído aleatório.
+- **Discriminador:** responsável por distinguir imagens reais
+  de imagens produzidas pelo gerador.
+
+#### Resultados
+
+Foram salvas versões do gerador após 5.000, 10.000 e 20.000
+passos de treinamento. Para a comparação visual, foram
+utilizados os mesmos vetores de ruído em cada etapa.
+
+![Evolução do treinamento da GAN](gan/resultados/comparacao_gan.png)
+
+Os [modelos treinados](gan/modelos/) estão disponíveis para
+reprodução dos resultados sem a necessidade de realizar
+um novo treinamento.
 
 ## Tecnologias utilizadas
 
